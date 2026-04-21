@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Welcome";
+    var numTimes = (int)(ViewData["NumTimes"] ?? 1);
+}
+
+<h1>Welcome</h1>
+@for (var i = 0; i < numTimes; i++)
+{
+    <p>@ViewData["Message"]</p>
+}
